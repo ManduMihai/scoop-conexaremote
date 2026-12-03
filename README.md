@@ -5,7 +5,7 @@ Install and keep [Conexa Remote](https://conexaremote.com) updated on Windows vi
 ## Install
 
 ```powershell
-scoop bucket add conexa https://github.com/conexaremote/scoop-conexaremote
+scoop bucket add conexa https://github.com/ManduMihai/scoop-conexaremote
 scoop install conexa/conexa-remote
 ```
 
